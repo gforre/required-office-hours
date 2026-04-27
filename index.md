@@ -8,6 +8,10 @@ layout: default
 <!-- This is a comment. Below, you'll see code for inserting an image. To make this image appear, update <custom-path>. To add an image, save it inside the imgs folder of this repository. -->
 <img src="required-office-hours/static/imgs/logo.png" alt="Image of Comp110 rainbow logo. "  width="500"/>
 
+<img src="static/imgs/logo.png" alt="Image of Comp110 rainbow logo." width="500"/>
+
+<img src="static/imgs/output.png" alt="graph of distribution of office hour visits." width="500"/>
+
 ## This is a small header
 
 We use data from the UNC course evaluations to determine whether or not office hours should be required for all students.
