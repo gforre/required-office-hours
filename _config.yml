@@ -18,15 +18,15 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Should office hours be required?
+title: "Should office hours be required?"
 email: gforr@unc.edu
 description: >- # this means to ignore newlines until "baseurl:"
-  We use data from the UNC course evaluations to determine whether or not office hours should be required for all students.
+  "We use data from the UNC course evaluations to determine whether or not office hours should be required for all students.
   We compared students' office hour attendance, their percieved usefulness of it, prior experience, and their reported course difficulty.
   We found that required office hours for everyone would likely not be beneficial. 
   Students with zero office hour visits often reported low to medium difficulty scores, and there was a non-negligible amount of students with coding experience.
-  Those who did attend office hours did not find them overwhelmingly effective, with most scores being low to mid range.
-baseurl: "required-office-hours" # the subpath of your site, e.g. /blog
+  Those who did attend office hours did not find them overwhelmingly effective, with most scores being low to mid range."
+baseurl: "required-office-hours" # the subpath of your site, e.g. /blog"
 url: "gforre.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
 github_username:  jekyll
